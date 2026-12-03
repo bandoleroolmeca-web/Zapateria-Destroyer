@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zapatería Destroyer | Calzado en Oaxaca</title>
+  <meta name="description" content="Zapatería Destroyer: calzado para dama, caballero y niños en Oaxaca de Juárez. Haz tu pedido por WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor nav-contenedor">
+      <a href="#inicio" class="logo">👟 Zapatería <span>Destroyer</span></a>
+
+      <nav id="menu" class="menu">
+        <ul>
+          <li><a href="#inicio" class="enlace-menu">Inicio</a></li>
+          <li><a href="#catalogo" class="enlace-menu">Catálogo</a></li>
+          <li><a href="#nosotros" class="enlace-menu">Nosotros</a></li>
+          <li><a href="#contacto" class="enlace-menu">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-acciones">
+        <button id="botonCarrito" class="carrito-boton" aria-label="Abrir carrito">
+          🛒 <span id="contadorCarrito" class="contador">0</span>
+        </button>
+        <button id="botonMenu" class="menu-boton" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="contenedor hero-contenido">
+        <div class="hero-texto">
+          <p class="etiqueta">Calzado en Oaxaca de Juárez</p>
+          <h1>Pisa fuerte con <span>Destroyer</span></h1>
+          <p>Tenis Nike y Adidas, y la comodidad de Flexi para dama, caballero y niños. Elige tu modelo, agrégalo al carrito y envíanos tu pedido por WhatsApp.</p>
+          <div class="hero-botones">
+            <a href="#catalogo" class="boton">Ver catálogo</a>
+            <a href="https://wa.me/529516076387" target="_blank" class="boton boton-secundario">Escríbenos</a>
+          </div>
+        </div>
+        <div class="hero-imagen">
+          <img src="img/nike-air-force-blanco.jpg" alt="Tenis Nike blancos">
+        </div>
+      </div>
+    </section>
+
+    <section class="marcas">
+      <div class="contenedor marcas-contenido">
+        <p>Marcas que manejamos</p>
+        <div class="marcas-lista">
+          <span>NIKE</span>
+          <span>ADIDAS</span>
+          <span>FLEXI</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="beneficios">
+      <div class="contenedor beneficios-grid">
+        <div class="beneficio">
+          <span class="beneficio-icono">✔️</span>
+          <h3>Calidad garantizada</h3>
+          <p>Modelos seleccionados con materiales resistentes.</p>
+        </div>
+        <div class="beneficio">
+          <span class="beneficio-icono">📏</span>
+          <h3>Todas las tallas</h3>
+          <p>Desde tallas infantiles hasta caballero.</p>
+        </div>
+        <div class="beneficio">
+          <span class="beneficio-icono">💬</span>
+          <h3>Pedidos por WhatsApp</h3>
+          <p>Te atendemos de forma rápida y personal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Nuestro catálogo</h2>
+        <p class="subtitulo-seccion">Busca, filtra y agrega tus favoritos al carrito.</p>
+
+        <div class="filtros">
+          <input type="text" id="buscador" class="buscador" placeholder="🔍 Buscar zapato...">
+
+          <div class="categorias">
+            <button class="boton-categoria activo" onclick="cambiarCategoria('Todos', this)">Todos</button>
+            <button class="boton-categoria" onclick="cambiarCategoria('Dama', this)">Dama</button>
+            <button class="boton-categoria" onclick="cambiarCategoria('Caballero', this)">Caballero</button>
+            <button class="boton-categoria" onclick="cambiarCategoria('Niños', this)">Niños</button>
+          </div>
+
+          <select id="marca" class="ordenar">
+            <option value="Todas">Todas las marcas</option>
+            <option value="Nike">Nike</option>
+            <option value="Adidas">Adidas</option>
+            <option value="Flexi">Flexi</option>
+          </select>
+
+          <select id="ordenar" class="ordenar">
+            <option value="ninguno">Ordenar por precio</option>
+            <option value="menor">Menor a mayor</option>
+            <option value="mayor">Mayor a menor</option>
+          </select>
+        </div>
+
+        <p id="mensajeVacio" class="mensaje-vacio">No encontramos productos con esa búsqueda 😕</p>
+
+        <div id="listaProductos" class="grid-productos"></div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="seccion seccion-gris">
+      <div class="contenedor nosotros">
+        <div class="nosotros-texto">
+          <h2 class="titulo-seccion">¿Quiénes somos?</h2>
+          <p>En <strong>Zapatería Destroyer</strong> nos dedicamos a ofrecer calzado cómodo, resistente y con estilo para toda la familia. Estamos en el centro de Oaxaca de Juárez y queremos que comprar tus zapatos sea fácil: revisa el catálogo en línea, arma tu pedido y nosotros te atendemos por WhatsApp.</p>
+          <p>Nuestra misión es que cada cliente encuentre el par perfecto al mejor precio.</p>
+        </div>
+        <div class="nosotros-datos">
+          <div class="dato"><strong>+13</strong><span>Modelos</span></div>
+          <div class="dato"><strong>3</strong><span>Marcas</span></div>
+          <div class="dato"><strong>6</strong><span>Días a la semana</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion">Contáctanos</h2>
+        <p class="subtitulo-seccion">Visítanos o escríbenos, con gusto te atendemos.</p>
+
+        <div class="contacto-grid">
+          <a class="contacto-tarjeta" href="https://wa.me/529516076387" target="_blank">
+            <span class="contacto-icono">💬</span>
+            <h3>WhatsApp</h3>
+            <p>+52 951 607 6387</p>
+          </a>
+          <a class="contacto-tarjeta" target="_blank">
+            <span class="contacto-icono">📍</span>
+            <h3>Dirección</h3>
+            <p>Mina #512, Oaxaca de Juárez, Oaxaca, México</p>
+          </a>
+          <div class="contacto-tarjeta">
+            <span class="contacto-icono">🕘</span>
+            <h3>Horario de atención</h3>
+            <p>Lunes a Sábado<br>9:00 a 19:00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© <span id="anio"></span> Zapatería Destroyer · Mina #318, Oaxaca de Juárez, Oax.</p>
+      <p class="creditos">Fotografías de <a href="https://unsplash.com" target="_blank">Unsplash</a> (licencia libre).</p>
+    </div>
+  </footer>
+
+  <div id="fondoOscuro" class="fondo-oscuro"></div>
+
+  <aside id="panelCarrito" class="panel-carrito">
+    <div class="carrito-encabezado">
+      <h3>Tu carrito</h3>
+      <button id="cerrarCarrito" class="cerrar" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div id="listaCarrito" class="lista-carrito"></div>
+
+    <div class="carrito-pie">
+      <div class="total">
+        <span>Total:</span>
+        <strong id="totalCarrito">$0</strong>
+      </div>
+      <input type="text" id="nombreCliente" class="campo" placeholder="Tu nombre (opcional)">
+      <button id="botonEnviar" class="boton boton-whatsapp">Enviar pedido por WhatsApp</button>
+      <button id="botonVaciar" class="boton-texto">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <div id="aviso" class="aviso"></div>
+
+  <a href="https://wa.me/529516076387" target="_blank" class="whatsapp-flotante" aria-label="WhatsApp">💬</a>
+
+  <script src="js/productos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
